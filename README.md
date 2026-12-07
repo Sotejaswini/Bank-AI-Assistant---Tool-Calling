@@ -923,3 +923,9 @@ The next step is to evolve this application into an **Agentic AI application** w
 This project is created for **educational and demonstration purposes**.
 
 The banking data and APIs used in this application are mock implementations and must not be used for real financial transactions or production banking systems.
+
+---
+## License
+
+This project is licensed under the MIT License.
+---
