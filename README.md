@@ -1,4 +1,4 @@
-# Simple Tool Calling App
+# Bank Policy AI Assistant - Tool Calling App
 
 A hands-on Generative AI application demonstrating **LLM Tool Calling** using Python, LangChain, Groq, Streamlit, and a simple RAG pipeline.
 
